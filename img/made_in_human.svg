@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="made_in_human.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.76167929"
+     inkscape:cx="410.27766"
+     inkscape:cy="613.77538"
+     inkscape:window-width="1920"
+     inkscape:window-height="1057"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Capa 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <ellipse
+       style="fill:#0085ff;fill-opacity:1;stroke-width:0.264583"
+       id="path1"
+       cx="105.6051"
+       cy="77.607033"
+       rx="36.994736"
+       ry="37.515789" />
+    <ellipse
+       style="fill:#0085ff;fill-opacity:1;stroke-width:0.293604"
+       id="path2"
+       cx="106.82092"
+       cy="144.82285"
+       rx="74.336838"
+       ry="25.878946" />
+    <ellipse
+       style="fill:#0085ff;fill-opacity:1;stroke-width:0.387252"
+       id="ellipse3"
+       cx="34.457741"
+       cy="218.11272"
+       rx="33.568752"
+       ry="47.841873"
+       transform="matrix(-0.42036625,0.90735452,0.66684725,0.74519443,0,0)" />
+    <ellipse
+       style="fill:#0085ff;fill-opacity:1;stroke-width:0.387252"
+       id="ellipse4"
+       cx="205.28568"
+       cy="10.111304"
+       rx="33.568752"
+       ry="47.841873"
+       transform="matrix(0.42036625,0.90735452,-0.66684725,0.74519443,0,0)" />
+  </g>
+</svg>
